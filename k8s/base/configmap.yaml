@@ -1,0 +1,9 @@
+# EXPERIMENTAL — ver k8s/README.md
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+data:
+  ENVIRONMENT: production
+  CORS_ORIGINS: "" # mismo origen: sin CORS
+  SEED_DATA: "false"
